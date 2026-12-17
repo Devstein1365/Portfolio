@@ -8,7 +8,7 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            I am <span className="blue">Oga Gospel Oligwu</span>
+            I am <span className="blue">Oga Gospel Oligwu </span>
             from <span className="blue">Abuja, Nigeria.</span>
             <br />
             I am currently a final year Mechatronics Engineering student at
