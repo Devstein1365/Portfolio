@@ -6,13 +6,14 @@ function Type() {
     <Typewriter
       options={{
         strings: [
-          "Fullstack Developer",
-          "MERN Stack Engineer",
+          "Frontend Developer",
+          "Software Engineer",
           "React + Node.js Developer",
           "Building for Production",
         ],
         autoStart: true,
         loop: true,
+        // typeSpeed: 1,
         deleteSpeed: 50,
       }}
     />

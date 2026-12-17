@@ -4,6 +4,8 @@ import ProjectCard from "./ProjectCards";
 import hotelImg from "../../Assets/Projects/hotel.png";
 import examImg from "../../Assets/Projects/online-exam1.jpeg";
 import unifyrImg from "../../Assets/Projects/unifyr.png";
+import learniumImg from "../../Assets/Projects/learnium.png";
+import mketImg from "../../Assets/Projects/mket.png";
 import wonderImg from "../../Assets/Projects/wondertix.png";
 import kanbanImg from "../../Assets/Projects/kanban.jpg";
 import cygenImg from "../../Assets/Projects/cygen.png";
@@ -24,12 +26,22 @@ function Projects() {
           {/* unifyr  */}
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={unifyrImg}
+              imgPath={learniumImg}
               isBlog={false}
-              title="Unifyr"
-              description="A modern React-based dashboard application demonstrating component-based architecture, reusable UI components, and responsive layouts across multiple service categories."
-              ghLink="https://github.com/Devstein1365/unifyr_frontend"
-              demoLink={"https://unifyr-sigma.vercel.app"}
+              title="Learnium_Pulse"
+              description="An interactive AI study and course workspace built with Vue 3 (Composition API), Pinia, Vue Router, and Tailwind CSS. Features real-time progress tracking, persistent per-lesson notes, and an AI study assistant."
+              ghLink="https://github.com/Devstein1365/learnium_pulse"
+              demoLink={"https://learnium-pulse.vercel.app"}
+            />
+          </Col>
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={mketImg}
+              isBlog={false}
+              title="Mket"
+              description="A responsive student e-commerce marketplace built with React and Tailwind CSS, featuring category filtering, real-time product search, and intuitive buyer and listing workflows."
+              ghLink="https://github.com/Devstein1365/MKET-Student-Market-Place-"
+              demoLink={"https://mket13.vercel.app"}
             />
           </Col>
 
@@ -58,7 +70,7 @@ function Projects() {
           </Col>
 
           {/* Hotel Management API */}
-          <Col md={4} className="project-card">
+          {/* <Col md={4} className="project-card">
             <ProjectCard
               imgPath={hotelImg}
               isBlog={false}
@@ -67,7 +79,7 @@ function Projects() {
               ghLink="https://github.com/Devstein1365/hotel-management"
               demoLink={"https://hotel-management-1-3i2q.onrender.com/"}
             />
-          </Col>
+          </Col> */}
 
           {/* Kanband Board  */}
           <Col md={4} className="project-card">

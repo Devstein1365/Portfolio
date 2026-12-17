@@ -11,7 +11,7 @@ function AboutCard() {
             I am <span className="blue">Oga Gospel Oligwu</span>
             from <span className="blue">Abuja, Nigeria.</span>
             <br />
-            I am currently a 400 Level Mechatronics Engineering student at
+            I am currently a final year Mechatronics Engineering student at
             Federal University of Technology, Minna.
             <br />
             Alongside engineering, I have hands-on experience

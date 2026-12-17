@@ -10,12 +10,13 @@ import {
   DiPhp,
   DiMysql,
 } from "react-icons/di";
-import { SiFirebase, SiNestjs, SiTailwindcss} from "react-icons/si";
+import { SiFirebase, SiNestjs, SiTailwindcss, SiVuedotjs} from "react-icons/si";
 
 function Techstack() {
    const techs = [
     { icon: <DiJavascript1 />, name: "JavaScript" },
     { icon: <DiPhp />, name: "PHP" },
+    {icon: <SiVuedotjs />, name: "Vue.js"},
     { icon: <DiNodejs />, name: "Node.js" },
     { icon: <DiReact />, name: "React.js" },
     { icon: <SiTailwindcss />, name: "Tailwind CSS" },

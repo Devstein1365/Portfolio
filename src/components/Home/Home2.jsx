@@ -18,8 +18,9 @@ function Home2() {
               I discovered programming through Mechatronics Engineering and it
               became the most serious thing I do.
               <br />
-              <br /> I work across the full MERN stack —
-              <b className="blue"> React</b> on the frontend,
+              <br /> I work across the fullstack —
+              <b className="blue"> React</b> & 
+              <b className="blue"> Vue</b> on the frontend,
               <b className="blue"> Node.js and Express</b> on the backend,
               <b className="blue"> MongoDB</b> for data. I have shipped a
               production ticketing platform for a real Nigerian event, built a
