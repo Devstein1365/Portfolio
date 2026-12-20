@@ -1,4 +1,4 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
 Disallow:
-Sitemap: https://www.gospel13.tech/sitemap.xml
+Sitemap: https://gospel13.vercel.app/sitemap.xml

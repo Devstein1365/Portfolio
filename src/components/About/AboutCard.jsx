@@ -7,26 +7,41 @@ function AboutCard() {
     <Card className="quote-card-view">
       <Card.Body>
         <blockquote className="blockquote mb-0">
-          <p style={{ textAlign: "justify" }}>
-            I am <span className="blue">Oga Gospel Oligwu </span>
-            from <span className="blue">Abuja, Nigeria.</span>
-            <br />
-            I am currently a final year Mechatronics Engineering student at
+           <p style={{ textAlign: "justify" }}>
+            I'm <span className="blue">Oga Gospel Oligwu</span>, a
+            software engineer from{" "}
+            <span className="blue">Abuja, Nigeria</span>, currently
+            completing my Mechatronics Engineering degree at the
             Federal University of Technology, Minna.
             <br />
-            Alongside engineering, I have hands-on experience
-            building ticketing platforms, business dashboards, REST APIs, and an
-            IoT interface that reads live hardware sensor dataand deploying
-            production-grade web applications. Over time,
-            I’ve built several projects ranging from{" "}
-            <b className="blue">Booking Systems</b> and{" "}
-            <b className="blue">IoT dashboards</b> to {" "}
-            <b className="blue">Marketplace</b> and {" "}
-            <b className="blue">Ecommerce Platforms</b>
+            <br />
+
+            My journey into software development started through
+            Mechatronics Engineering, where my interest in technology
+            grew beyond hardware into programming and software
+            engineering.
             <br />
             <br />
-            Apart from coding, some other activities that I enjoy!
+
+            I work across the full stack, building responsive
+            frontend applications, backend services, REST APIs,
+            and database-driven systems. My experience includes
+            business applications, digital marketplaces, event
+            ticketing platforms, and hardware-connected dashboards.
+            <br />
+            <br />
+
+            I enjoy understanding how systems work, solving
+            engineering problems, and turning ideas into functional
+            software products. I'm also interested in system design,
+            embedded systems, fintech, and the intersection of
+            software and hardware.
+            <br />
+            <br />
+
+            Outside software development, I enjoy:
           </p>
+
           <ul>
             <li className="about-activity">
               <ImPointRight /> Learning new technologies

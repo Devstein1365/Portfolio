@@ -1,3 +1,4 @@
+
 import React from "react";
 import Typewriter from "typewriter-effect";
 
@@ -6,15 +7,17 @@ function Type() {
     <Typewriter
       options={{
         strings: [
+          "Full-Stack Software Engineer",
           "Frontend Developer",
-          "Software Engineer",
-          "React + Node.js Developer",
-          "Building for Production",
+          "Backend Developer",
+          "Building Practical Software",
+          "Mechatronics Engineering Student",
         ],
         autoStart: true,
         loop: true,
-        // typeSpeed: 1,
-        deleteSpeed: 50,
+        delay: 60,
+        deleteSpeed: 35,
+        pauseFor: 1800,
       }}
     />
   );

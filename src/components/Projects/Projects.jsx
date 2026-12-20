@@ -4,6 +4,7 @@ import ProjectCard from "./ProjectCards";
 import hotelImg from "../../Assets/Projects/hotel.png";
 import examImg from "../../Assets/Projects/online-exam1.jpeg";
 import unifyrImg from "../../Assets/Projects/unifyr.png";
+import fingrmidiImg from "../../Assets/Projects/fingrmidi.png";
 import learniumImg from "../../Assets/Projects/learnium.png";
 import mketImg from "../../Assets/Projects/mket.png";
 import wonderImg from "../../Assets/Projects/wondertix.png";
@@ -23,25 +24,28 @@ function Projects() {
           Here are a few projects I've built and learned from.
         </p> */}
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
-          {/* unifyr  */}
+
+           {/* fingrMidi */}
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={learniumImg}
+              imgPath={fingrmidiImg}
               isBlog={false}
-              title="Learnium_Pulse"
-              description="An interactive AI study and course workspace built with Vue 3 (Composition API), Pinia, Vue Router, and Tailwind CSS. Features real-time progress tracking, persistent per-lesson notes, and an AI study assistant."
-              ghLink="https://github.com/Devstein1365/learnium_pulse"
-              demoLink={"https://learnium-pulse.vercel.app"}
+              title="fingrMidi"
+              description="A real-time MIDI chord detection and visualization application for digital piano keyboards. Uses the Web MIDI API to capture keyboard input, identify played notes and chords, and display them through an interactive 88-key piano interface."
+              ghLink="https://github.com/Devstein1365/fingrMidi"
+              demoLink="https://fingrmidi.vercel.app"
             />
           </Col>
+
+           {/* Unifyr */}
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={mketImg}
+              imgPath={unifyrImg}
               isBlog={false}
-              title="Mket"
-              description="A responsive student e-commerce marketplace built with React and Tailwind CSS, featuring category filtering, real-time product search, and intuitive buyer and listing workflows."
-              ghLink="https://github.com/Devstein1365/MKET-Student-Market-Place-"
-              demoLink={"https://mket13.vercel.app"}
+              title="Unifyr"
+              description="A full-stack multi-service business platform supporting services such as printing and branding, food delivery, recruitment, real estate, wedding planning, and wellness. Includes authentication, order management, administrative dashboards, reporting, PDF invoices, and Excel exports."
+              ghLink="https://github.com/Devstein1365/unifyr_frontend"
+              demoLink="https://unifyr-sigma.vercel.app"
             />
           </Col>
 
@@ -57,6 +61,30 @@ function Projects() {
             />
           </Col>
 
+          {/* Mket */}
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={mketImg}
+              isBlog={false}
+              title="Mket"
+              description="A responsive student e-commerce marketplace built with React and Tailwind CSS, featuring category filtering, real-time product search, and intuitive buyer and listing workflows."
+              ghLink="https://github.com/Devstein1365/MKET-Student-Market-Place-"
+              demoLink={"https://mket13.vercel.app"}
+            />
+          </Col>
+
+          {/* Learnium */}
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={learniumImg}
+              isBlog={false}
+              title="Learnium_Pulse"
+              description="An interactive AI study and course workspace built with Vue 3 (Composition API), Pinia, Vue Router, and Tailwind CSS. Features real-time progress tracking, persistent per-lesson notes, and an AI study assistant."
+              ghLink="https://github.com/Devstein1365/learnium_pulse"
+              demoLink={"https://learnium-pulse.vercel.app"}
+            />
+          </Col>
+          
           {/* wondertix  */}
           <Col md={4} className="project-card">
             <ProjectCard
@@ -82,7 +110,7 @@ function Projects() {
           </Col> */}
 
           {/* Kanband Board  */}
-          <Col md={4} className="project-card">
+          {/* <Col md={4} className="project-card">
             <ProjectCard
               imgPath={kanbanImg}
               isBlog={false}
@@ -91,7 +119,7 @@ function Projects() {
               ghLink="https://github.com/Devstein1365/Kanban-Board"
               demoLink={"https://kanband13.vercel.app"}
             />
-          </Col>
+          </Col> */}
         </Row>
       </Container>
     </Container>
